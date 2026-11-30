@@ -63,20 +63,9 @@ Post the collection with whatever names you could put to it.
     Post it to the shared board before Tuesday, and bring it with you: we're going to work on each other's in the session!
 
 
-## 🔧 SETUP — do this before Week 13
+## 🔧 SETUP — no longer needed
 
-We're building things together in class next week, so arrive with a working tool. Get access sorted, make one throwaway thing with it, confirm it actually works.
-
-Browser-based options: [Websim](https://websim.com), [Claude Artifacts](https://claude.ai), [v0](https://v0.dev), [Bolt](https://bolt.new), Lovable. Claude Code or Codex are fine if you already live in a terminal. But whatever you pick has to give you a **link someone else can open**!
-
-NOTE about [Websim](https://websim.com/blog/make-ai-apps): whoever you hand your app to can use it **without signing up for anything**, and its built-in AI abilities (language models, image generation, text-to-speech) are free to run with no API keys. This will help next week, when you have to get a real person to try your thing.
-
-!!! warning "Whatever you use, don't put anything personal in it"
-
-    These are hosted services and your app may well be public. So build the tool, but don't feed it your data!
-
-
-**If you can't get anything working, don't quietly give up! Bring it to class Tuesday and we'll sort it out together.** We'll spend the last part of the session making sure everyone leaves with a link that opens, because next week is a build day and a dead free tier discovered at 6pm is a lost evening.
+Change of plans: we're not building in class in Week 13, so there's nothing to set up! See [Week 13](../quests/week-13.md) for what we're doing instead.
 
 ## 📌 Deadline
 
