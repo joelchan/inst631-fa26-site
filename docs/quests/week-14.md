@@ -7,8 +7,8 @@ part: 4
 partname: AI and HCI
 topic: Wrap up
 format: in-person
-read: true
-watch: true
+read: false
+watch: false
 play: true
 reflection: none
 deadline: "[Accessibility Testing Mission](../missions/accessibility-testing.md) Part 3"
@@ -23,32 +23,32 @@ tags:
 
 !!! note "No reflection this final week"
 
-    I'm announcing this early so nobody writes one!
+    I'm announcing this early so nobody writes one! There's just a short PLAY instead.
 
 
-## 🃏 PLAY — part 2 of 2
+## 🃏 PLAY — day one, in reverse
 
-**Watch someone use the thing you made.**
+On the first day, you made something out of clay to show how you felt starting this class. This week we flip it around: how are you *leaving*?
 
-1. Give your tool to **one person** (ideally not a classmate!), and ask them to do the thing it's for. 
-2. Observe them trying to do it without explaining, rescuing, or narrating. Note where they hesitated, what they clicked that you didn't expect, and what they thought it would do.
-3. Rebuild. Your v2 should address what you saw, rather than what you'd planned.
-4. Bring both versions.
+Make yourself a frame on this week's Miro board, and put three things in it:
 
-The question to carry into class: *what did watching one person tell you that you could not have specified in advance?*
+1. **An artifact that stands for what this class has been for you.** It can be anything: a photo of an object, a screenshot of something you made this term (a sketch, a finding from a mission, a sticky from one of our boards, a line from one of your reflections), or something from your everyday life that you now see differently.
+	- **No caption!** In class, a classmate will guess what it says about your semester first, and then you tell us what it actually means.
+	- If it helps, think before and after. What do you notice now that you didn't notice in September? On day one, your group also wrote down what HCI *is*. What would you write now?
+2. **The questions you're leaving with.** One or two questions you still have, about HCI, about design, about AI, or about your own work. They don't need answers from you! In class, your classmates will take a crack at them. Good ones are often things this class stirred up and didn't settle, or things you want to try out at work or in your next course.
+3. **A link to something that helps you think about your future in HCI.** A talk, a newsletter, a blog, a community, a job posting you keep going back to, someone whose work you follow: whatever helps you think about where you might go from here. We'll all leave with a shared reading (and watching) list!
+
+Rough is great, and so is weird. We'll walk the board together in class, and everyone will get a chance to share.
+
+!!! tip "Stuck on the artifact?"
+
+    Scroll back through your own reflections, or the Miro boards from this term, and grab the first thing that makes you go *"oh yeah, that."* Don't overthink it!
+
 
 !!! warning "Hand-in"
 
-    **PLAY** → link both versions on this week's Miro board, due midnight the night before class. **No reflection this final week.**
+    **PLAY** → your frame on this week's Miro board, due midnight the night before class. **No reflection this final week.**
 
-
-## 📚📺 The closer, all in one
-
-*"The goal of this part is for you to reflect on your own life, and re-design parts of it to improve your experience."*
-
-1. [How to use design thinking to create a happier life for yourself](https://ideas.ted.com/how-to-use-design-thinking-to-create-a-happier-life-for-yourself/): the TED Ideas post plus the TEDx talk (either or both). *"Be honest with yourself, and scribble notes (that you do not have to share with us!): which of the dysfunctional beliefs haunt you? What gravity problems are you experiencing? What are your three Odyssey plans?"*
-2. Your v2 counts as one of these prototypes, if you want it to.
-3. **After the course ends, actually keep using it.**
 
 ## 📌 Deadline
 

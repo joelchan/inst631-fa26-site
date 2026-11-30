@@ -213,8 +213,6 @@ Joel is away, but you'll get to hear from [Yimin Xiao](https://yiminxiao.com/), 
 
     🃏 **PLAY**: the sparkle-button audit: collect the AI features already in the products you use
 
-    🔧 **SETUP**: get a working AI build tool sorted (e.g., Websim, Claude Artifacts, v0, Bolt: it just has to give you a link someone else can open). Bring it Tuesday whether or not it works! We'll finish the job together in class
-
     Weekly reflection
 
     **Deadline (by class time): [Accessibility Testing Mission](missions/accessibility-testing.md), manual inspection**
@@ -234,7 +232,7 @@ What is the role of an HCI expert in the age of AI?
 
     📺 **WATCH**: Maggie Appleton, *Home-cooked Software and Barefoot Programmers* (~27 min). CYO options on the week page: Frank Elavsky's post on prototyping, Andy Matuschak's *Two Accidental Tyrannies*, and a talk by Jenny Wen
 
-    🃏 **NO PLAY**: we build in class instead, so come with a working tool and an idea
+    🃏 **NO PLAY**: a few classmates will show how they build with AI, and we'll check in on the accessibility comparison, so have your Part 1 and 2 findings handy
 
     Weekly reflection
 
@@ -247,7 +245,7 @@ What is the role of an HCI expert in the age of AI?
 
 !!! abstract "Before class"
 
-    📚📺🃏 **All in one**: design thinking for your own life (TED post ~15 min, plus the talk at the foot of it), *and* **watch someone use the thing you made**: hand your tool to one person (ideally not a classmate), observe without explaining or rescuing, then rebuild. Your v2 should address what you saw, rather than what you'd planned. Bring **both versions**
+    🃏 **PLAY**: day one, in reverse. On this week's Miro board, post (1) an artifact that stands for what this class has been for you (an object, a screenshot, anything!), with **no caption**, (2) the questions you're leaving with, and (3) a link to something that helps you think about your future in HCI
 
     **No reflection this final week**
 

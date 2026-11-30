@@ -11,7 +11,7 @@ read: true
 watch: true
 play: false
 reflection: standard
-compareanchor: week-12 build
+compareanchor: read-watch
 deadline: "[Accessibility Testing Mission](../missions/accessibility-testing.md) Part 2"
 tags:
   - quest
@@ -43,12 +43,9 @@ Maggie Appleton, [*Home-cooked Software and Barefoot Programmers*](https://www.y
 
 ## 🃏 NO PLAY
 
-We're building v1 together in the session instead, so come with a working tool and an idea! *(Setup was Week 12's job.)*
+Change of plans: we won't be building in class after all! Instead, a few of your classmates will show us how they've been building with AI (their *process*, not just what they made), and we'll discuss it together.
 
-!!! warning "We're suspending a rule for two weeks"
-
-    The standing rule in this course is *don't use tech you're still learning (stay analog if unsure).* These two weeks invert it deliberately: the whole question is what becomes possible when the tooling stops being the barrier. We'll go back to the usual rule after that.
-
+We'll also check in on the comparison for Part 3 of the [Accessibility Testing Mission](../missions/accessibility-testing.md), so have your findings from Parts 1 and 2 handy.
 
 ## 📌 Deadline
 
@@ -60,7 +57,7 @@ Three things: a **Snag**, a **Compare**, and an **Ask**. There's no word count a
 
 **Snag.** One specific place you got stuck, reread, or bounced off. Quote the sentence, or give the page number or timestamp. If you feel inspired, try to articulate what the snag is, but even the quote/sentence/timestamp alone is fine. *"I didn't really get ID 1"* is too vague to be a snag; better would be something like *"I couldn't understand Norman's distinction between real and perceived affordances (ID 1, p. 30)"*.
 
-**Compare.** No separate PLAY this week, so use the throwaway tool you built in Week 12's setup, and the thing you're arriving wanting to make. Reflect on it in relation to the READ or WATCH, and try to identify a *"huh. that's funny/interesting/weird/cool"* or *"ahhh i see/get it now"* reaction that connects one idea (e.g., a concept, a design heuristic, or something else) with something concrete in what you did (process or product).
+**Compare.** No PLAY this week, so put the READ and the WATCH side by side instead. Try to identify a *"huh. that's funny/interesting/weird/cool"* or *"ahhh i see/get it now"* reaction that connects one idea in one of them (e.g., a concept, a claim, or an example) with something in the other: where they agree, where one complicates the other, or where one gives you a concrete case of what the other only argues.
 
 **Ask.** One question you *cannot* answer from this week's materials and think is worth class time.
 
